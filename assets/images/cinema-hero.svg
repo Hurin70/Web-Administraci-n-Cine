@@ -1,0 +1,51 @@
+<!-- Imagen Hero para Cine 2.0 -->
+<svg width="600" height="400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cinemaGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Fondo -->
+  <rect width="100%" height="100%" fill="url(#cinemaGradient)"/>
+  
+  <!-- Pantalla de cine -->
+  <rect x="50" y="80" width="500" height="280" rx="20" fill="#2c3e50" stroke="#34495e" stroke-width="3"/>
+  <rect x="70" y="100" width="460" height="240" rx="10" fill="#1a1a1a"/>
+  
+  <!-- Luces del techo -->
+  <circle cx="150" cy="40" r="8" fill="#ffd700" opacity="0.8"/>
+  <circle cx="300" cy="30" r="8" fill="#ffd700" opacity="0.8"/>
+  <circle cx="450" cy="40" r="8" fill="#ffd700" opacity="0.8"/>
+  
+  <!-- Asientos -->
+  <g fill="#c0392b">
+    <rect x="100" y="370" width="15" height="20" rx="3"/>
+    <rect x="120" y="370" width="15" height="20" rx="3"/>
+    <rect x="140" y="370" width="15" height="20" rx="3"/>
+    <rect x="180" y="370" width="15" height="20" rx="3"/>
+    <rect x="200" y="370" width="15" height="20" rx="3"/>
+    <rect x="220" y="370" width="15" height="20" rx="3"/>
+    <rect x="260" y="370" width="15" height="20" rx="3"/>
+    <rect x="280" y="370" width="15" height="20" rx="3"/>
+    <rect x="300" y="370" width="15" height="20" rx="3"/>
+    <rect x="340" y="370" width="15" height="20" rx="3"/>
+    <rect x="360" y="370" width="15" height="20" rx="3"/>
+    <rect x="380" y="370" width="15" height="20" rx="3"/>
+    <rect x="420" y="370" width="15" height="20" rx="3"/>
+    <rect x="440" y="370" width="15" height="20" rx="3"/>
+    <rect x="460" y="370" width="15" height="20" rx="3"/>
+  </g>
+  
+  <!-- Texto en pantalla -->
+  <text x="300" y="200" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#ffffff" text-anchor="middle">
+    CINE 2.0
+  </text>
+  <text x="300" y="240" font-family="Arial, sans-serif" font-size="18" fill="#ecf0f1" text-anchor="middle">
+    La mejor experiencia cinematográfica
+  </text>
+  
+  <!-- Efectos de luz -->
+  <polygon points="70,100 300,150 530,100 530,340 300,290 70,340" fill="url(#cinemaGradient)" opacity="0.3"/>
+</svg>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Upload</title>
+</head>
+<body>
+    <h1>Test Multimedia Upload</h1>
+    
+    <div>
+        <h3>Test Video Upload</h3>
+        <input type="file" id="video-test" accept=".mp4,.webm,.avi,.mov">
+        <button onclick="testUpload('video')">Upload Video</button>
+        <div id="video-result"></div>
+    </div>
+    
+    <div>
+        <h3>Test Audio Upload</h3>
+        <input type="file" id="audio-test" accept=".mp3,.wav,.ogg,.m4a">
+        <button onclick="testUpload('audio')">Upload Audio</button>
+        <div id="audio-result"></div>
+    </div>
+
+    <script>
+        function testUpload(type) {
+            const fileInput = document.getElementById(type + '-test');
+            const file = fileInput.files[0];
+            
+            if (!file) {
+                document.getElementById(type + '-result').innerHTML = 'No file selected';
+                return;
+            }
+
+            const formData = new FormData();
+            formData.append('media_file', file);
+            formData.append('media_type', type);
+
+            document.getElementById(type + '-result').innerHTML = 'Uploading...';
+
+            fetch('upload-media.php', {
+                method: 'POST',
+                body: formData
+            })
+            .then(response => response.json())
+            .then(data => {
+                document.getElementById(type + '-result').innerHTML = JSON.stringify(data, null, 2);
+            })
+            .catch(error => {
+                document.getElementById(type + '-result').innerHTML = 'Error: ' + error;
+            });
+        }
+    </script>
+</body>
+</html>
